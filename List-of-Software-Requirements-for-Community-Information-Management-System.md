@@ -12,3 +12,5 @@
 10. Community moderators shall be able to create templates for posts.
 11. Post templates shall be customizable to include such types of data as: image, video, url, document/file, date/time, gps coordinate, label/tag.
 12. Post templates shall be customizable to include various fields such as: input text, checkbox, radio button, dropdown menu.
+
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Cbc54a54d48bc4d99819724b161e64839/projects/MwPN4EZ2sqb/pages/845f9a3491b4484f9e4f543ef4d264f4/image/845f9a3491b4484f9e4f543ef4d264f4.png?1709557791475)
