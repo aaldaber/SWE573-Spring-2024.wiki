@@ -12,5 +12,11 @@
 10. Community moderators shall be able to create templates for posts.
 11. Post templates shall be customizable to include such types of data as: image, video, url, document/file, date/time, gps coordinate, label/tag.
 12. Post templates shall be customizable to include various fields such as: input text, checkbox, radio button, dropdown menu.
-
-![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Cbc54a54d48bc4d99819724b161e64839/projects/MwPN4EZ2sqb/pages/845f9a3491b4484f9e4f543ef4d264f4/image/845f9a3491b4484f9e4f543ef4d264f4.png?1709557791475)
+13. Each community shall have its own set of templates.
+14. After a community moderator creates a template, that template shall be available to regular users for creating new posts.
+15. In a community, a user shall be able to sort the posts by most viewed, most commented, and most starred.
+16. By default, the posts are sorted by date of publication.
+### Moderation
+17. Community moderators shall be able to publish community rules when creating communities or when editing them.
+18. Community moderators shall be able to delete posts that break the community rules.
+19. Community moderators shall be able to ban users that break the community rules.
