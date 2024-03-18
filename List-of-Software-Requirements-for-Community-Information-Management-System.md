@@ -22,3 +22,5 @@
 18. After a community moderator creates a template, that template shall be available to regular users for creating new posts.
 19. In a community, a user shall be able to sort the posts by most viewed, most commented, and most starred.
 20. By default, the posts are sorted by date of publication.
+21. A user shall be able to star a post he/she likes.
+22. A user shall be able to write a comment under a post.
