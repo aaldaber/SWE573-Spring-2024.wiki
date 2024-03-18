@@ -13,14 +13,15 @@
 10. Community moderators shall be able to publish community rules when creating communities or when editing them.
 11. Community moderators shall be able to delete posts that break the community rules.
 12. Community moderators shall be able to ban users that break the community rules.
+13. Community moderators shall be able to remove comments that break the community rules.
 ### Templates and posts
-13. In a community, the most basic type of data that can be posted is a textual message.
-14. Community moderators shall be able to create templates for posts.
-15. Post templates shall be customizable to include such types of data as: image, video, url, document/file, date/time, gps coordinate, label/tag.
-16. Post templates shall be customizable to include various fields such as: input text, checkbox, radio button, dropdown menu.
-17. Each community shall have its own set of templates.
-18. After a community moderator creates a template, that template shall be available to regular users for creating new posts.
-19. In a community, a user shall be able to sort the posts by most viewed, most commented, and most starred.
-20. By default, the posts are sorted by date of publication.
-21. A user shall be able to star a post he/she likes.
-22. A user shall be able to write a comment under a post.
+14. In a community, the most basic type of data that can be posted is a textual message.
+15. Community moderators shall be able to create templates for posts.
+16. Post templates shall be customizable to include such types of data as: image, video, url, document/file, date/time, gps coordinate, label/tag.
+17. Post templates shall be customizable to include various fields such as: input text, checkbox, radio button, dropdown menu.
+18. Each community shall have its own set of templates.
+19. After a community moderator creates a template, that template shall be available to regular users for creating new posts.
+20. In a community, a user shall be able to sort the posts by most viewed, most commented, and most starred.
+21. By default, the posts are sorted by date of publication.
+22. A user shall be able to star a post he/she likes.
+23. A user shall be able to write a comment under a post.
