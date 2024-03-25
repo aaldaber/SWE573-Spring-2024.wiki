@@ -27,3 +27,4 @@
 23. A user shall be able to write a comment under a post.
 24. Users shall be able to see all their starred and commented posts in the My Profile section.
 25. A user shall be able to filter and sort the starred and commented posts in the My Profile section by date.
+26. A user shall be able to see own post history sorted by date.
