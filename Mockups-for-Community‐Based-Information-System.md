@@ -37,3 +37,7 @@ Add a post using the created template
 ![image](https://github.com/aaldaber/SWE573-Spring-2024/assets/9216948/b13b227a-0862-4e61-855c-cfaf4e558fba)
 
 Display the created post
+
+![image](https://github.com/aaldaber/SWE573-Spring-2024/assets/9216948/9f2a02d4-cc8b-4e37-8ba7-16fadd6a3386)
+
+The use case diagram for the system actors
